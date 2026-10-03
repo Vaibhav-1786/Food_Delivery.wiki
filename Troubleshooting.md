@@ -1,8 +1,31 @@
-## Dependency issues
-Reinstall dependencies using the package manager and lockfiles included in the repository.
+## Backend does not start
 
-## Database issues
-Verify credentials, database availability, schema and migration order.
+- Confirm Python 3.10+ is installed.
+- Activate the virtual environment.
+- Run `pip install -r requirements.txt`.
+- Check `.env` database and secret settings.
 
-## API issues
-Verify that required backend services are running and that frontend API base URLs match the local services.
+## Database errors
+
+- Create the database from `schema.sql`.
+- Apply every migration in numeric order.
+- Load `seed.sql` where reference data is required.
+- Verify MySQL credentials.
+
+## Frontend cannot reach API
+
+- Confirm Flask is running on port 5000.
+- Check the frontend API base configuration.
+- Check browser network errors and CORS configuration.
+
+## OTP problems
+
+For local mobile OTP testing, check the documented debug mode. For real email OTP, verify SMTP configuration and email enablement.
+
+## Razorpay errors
+
+If Razorpay keys are missing, the application intentionally reports that payment is not configured rather than pretending a payment succeeded.
+
+## AI features fail
+
+Verify the server-side OpenRouter API key, model and base URL.
