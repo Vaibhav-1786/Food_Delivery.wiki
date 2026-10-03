@@ -1,5 +1,3 @@
-# Setup and Installation
-
 ## General prerequisites
 
 Install the runtime/tooling listed in [[Tech-Stack]] and the repository README.
